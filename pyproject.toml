@@ -1,0 +1,39 @@
+[project]
+name = "lfx-wikivectors"
+dynamic = ["version"]
+description = "WikiVectors for Langflow: search current English Wikipedia, get cited answers, and read pages. Every paragraph has its link, revision and license."
+readme = "README.md"
+requires-python = ">=3.10,<3.16"
+license = "MIT"
+authors = [{ name = "WikiVectors" }]
+keywords = ["langflow", "lfx", "extension", "bundle", "wikipedia", "search", "rag", "wikivectors"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "lfx>=1.13.0,<2.0.0",
+    "httpx>=0.27",
+]
+
+[project.urls]
+Homepage = "https://wikivectors.com"
+Documentation = "https://wikivectors.com/docs/frameworks#langflow"
+Repository = "https://github.com/wikivectors/wikivectors-langflow"
+
+[project.entry-points."langflow.extensions"]
+lfx-wikivectors = "lfx_wikivectors"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/lfx_wikivectors/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lfx_wikivectors"]
+include = ["src/lfx_wikivectors/extension.json", "src/lfx_wikivectors/**/*.py"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/lfx_wikivectors", "tests", "README.md", "LICENSE", "pyproject.toml"]
