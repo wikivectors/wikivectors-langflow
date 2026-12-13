@@ -1,12 +1,12 @@
 [project]
 name = "lfx-wikivectors"
 dynamic = ["version"]
-description = "WikiVectors for Langflow: search current English Wikipedia, get cited answers, and read pages. Every paragraph has its link, revision and license."
+description = "WikiVectors for Langflow: search current English Wikipedia, get cited answers, batch fact-check claims, and read pages, infobox facts and tables. Every paragraph has its link, revision and license."
 readme = "README.md"
 requires-python = ">=3.10,<3.16"
 license = "MIT"
 authors = [{ name = "WikiVectors" }]
-keywords = ["langflow", "lfx", "extension", "bundle", "wikipedia", "search", "rag", "wikivectors"]
+keywords = ["langflow", "lfx", "extension", "bundle", "wikipedia", "search", "rag", "fact-check", "wikivectors"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",

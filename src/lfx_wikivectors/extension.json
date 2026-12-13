@@ -1,9 +1,9 @@
 {
   "$schema": "https://schemas.langflow.org/extension/v1.json",
   "id": "lfx-wikivectors",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": "WikiVectors",
-  "description": "Search current English Wikipedia in plain English, get short cited answers, and read whole pages. Every paragraph comes with its link, revision and license, and the index is updated within the hour.",
+  "description": "Search current English Wikipedia in plain English, get short cited answers, check up to 10 claims at once, and read pages, infobox facts and data tables. Every paragraph comes with its link, revision and license, and the index is updated within the hour.",
   "lfx": {
     "compat": ["1"]
   },

@@ -16,15 +16,18 @@ We tested each one. Full method and data in the linked guides.
 
 ## What's in this repo
 
-Three Langflow components that read **current English Wikipedia**, updated within the hour:
+Six Langflow components that read **current English Wikipedia**, updated within the hour:
 
 | Component | What it does |
 |---|---|
 | **WikiVectors Search** | Ask in plain English, get the best Wikipedia paragraphs. Each one has its page link, a link to the exact revision, and its license. Outputs text (for agents and prompts) and a table. |
 | **WikiVectors Answer** | A short answer that cites the paragraphs it used. Says "No answer" instead of guessing. |
+| **WikiVectors Check Claims** | Fact-check or answer 1 to 10 claims or questions in parallel (`yes_no`, `choice`, `number`, or `text`), each with cited links. Outputs text and a table. |
 | **WikiVectors Page** | One page as clean text: the lead, or the whole page by section. Follows redirects. |
+| **WikiVectors Facts** | Structured infobox facts for a Wikipedia page (born, died, population, area, founders, capital). Outputs text and a table. |
+| **WikiVectors Tables** | Structured data tables from a Wikipedia page (rankings, climate, election counts, lists), cited to the exact revision. Outputs text and a table. |
 
-All three work as **agent tools**: turn on *Tool Mode* and connect them to an Agent.
+All six work as **agent tools**: turn on *Tool Mode* and connect them to an Agent.
 
 ## Install
 
